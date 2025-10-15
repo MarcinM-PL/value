@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="PL">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: silver;
+        }
+        div{
+            margin-top: 40px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        form{
+            display: flex;
+            flex-direction: column;
+        }
+        input{
+            margin-bottom: 20px;
+        }
+        label{
+            font-size: x-large;
+        }
+ 
+    </style>
+</head>
+<body>
+    <div>
+        <form>
+            <input type="submit" value="wyślij">
+            <input type="reset" value="reset">
+            <label id="imie">imie:</label>
+            <input type="text" id="imie" value="Marek">
+            <label id="email">email:</label>
+            <input type="email" id="email" value="cos@gamil.com">
+            <label id="numer">numer:</label>
+            <input type="tel" id="numer" value="513835833">
+            <label id="XD">tak\nie:</label>
+            <label>
+                <input type="radio" value="tak" id="XD" name="tak\nie">tak
+            </label>
+            <label>
+                <input type="radio" value="nie" id="XD" name="tak\nie">nie
+            </label>
+            <label id="test">coś\aha</label>
+            <label>
+                <input type="checkbox" value="cos" id="test" name="a">coś
+            </label>
+            <label>
+                <input type="checkbox" value="aha" id="test" name="a">aha
+            </label>
+            <label id="kolor">kolor:</label>
+            <input type="color" id="kolor" value="#FBBC56">
+            <label id="H">godzina:</label>
+            <input type="time" id="H" value="15:45">
+            <label id="data">data:</label>
+            <input type="date" id="data" value="1960-10-12">
+            <label id="haslo">hasło:</label>
+            <input type="password" id="haslo" value="NIKTNIEWIEM">
+            <label id="rozmiar">suwak</label>
+            <input type="range" id="rozmiar" value="80">
+        </form>
+    </div>
+</body>
+
+</html>
